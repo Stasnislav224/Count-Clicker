@@ -1,0 +1,38 @@
+.counter__title {
+    font-size: 10em;
+    font-weight: 400;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 3rem;
+}
+
+.counter__btn-block {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    width: 50vw;
+    gap: 10px;
+    min-height: 5vw;
+}
+
+
+.counter__btn-block > button {
+    width: 200px;
+    height: 50px;
+    cursor: pointer;
+    border: 0;
+    box-shadow: 1px 1px 4px #000;
+    border-radius: 0.2rem;
+    font-size: 1.4em;
+    background-color: rgb(38, 185, 45);
+    color: #ffff;
+}
+
+.counter__btn-block > button:hover {
+    background-color: rgb(44, 151, 49);
+
+}
+
+.counter__btn-block > button:active {
+    box-shadow: inset 1px 1px 4px #000;
+}
